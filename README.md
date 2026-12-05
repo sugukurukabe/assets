@@ -1,0 +1,2 @@
+# assets
+Public image assets
